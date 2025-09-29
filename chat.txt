@@ -1,0 +1,5 @@
+
+ok, let me write again.
+
+I am working on a migration program for on-pem to AWS. The contract with us Wipro is that AWS will fund for this and AWS wants to know the resource uses.
+For each of the app we have separate account. Non-prod, Stage and Prod. for One of the app UHCI services are already being built. I was wondering what is the best way to extract monthly item wise spent on those services and estimate the annual cost.
